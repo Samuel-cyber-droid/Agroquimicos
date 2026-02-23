@@ -1,0 +1,19 @@
+# 1. Secretos y credenciales (¡NUNCA SUBIR!)
+.env
+credenciales_google.json
+*.pem
+*.key
+
+# 2. Entornos virtuales de Python y temporales
+venv/
+env/
+__pycache__/
+*.pyc
+
+# 3. Dependencias de Node.js (React)
+node_modules/
+dist/
+build/
+
+# 4. Base de datos local (si usas SQLite para pruebas)
+db.sqlite3
